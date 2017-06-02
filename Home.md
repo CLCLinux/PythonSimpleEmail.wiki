@@ -1,0 +1,3 @@
+Welcome to the PythonSimpleEmail wiki!
+How kewl is this!
+We are now at Ludicrous speed....
